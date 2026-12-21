@@ -50,7 +50,8 @@ Docker runs inside a **Debian 13 Proxmox LXC**. Docker containers run within tha
 
 | Application | Purpose |
 | --- | --- |
-| Jellyfin | Media streaming |
+| Jellyfin | My self-hosted media server |
+| Finamp | Music playback from Jellyfin on my iPhone 15 Pro |
 | Immich | Photo and video management |
 | Copyparty | File sharing and access |
 | Seerr | Media request management |
@@ -64,6 +65,8 @@ Docker runs inside a **Debian 13 Proxmox LXC**. Docker containers run within tha
 | Navidrome | Music streaming |
 | MusicGrabber | Music playlist and acquisition workflow |
 | FlareSolverr | Browser challenge assistance for compatible indexer requests |
+
+I installed Jellyfin on my Samsung Smart TV using Developer Mode and Apps2Samsung. On my iPad, I currently use the official Jellyfin app; I plan to switch to Moonfin. I'm also adding Moonbase, though its role in my setup is not documented yet.
 
 ---
 
