@@ -116,7 +116,7 @@ If you find my projects or documentation useful, you can support my work here:
 
 <p align="center">
   <a href="https://www.buymeacoffee.com/eddycak37">
-    <img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" height="40" alt="Buy Me a Coffee" />
+    <img src="https://logowik.com/content/uploads/images/buy-me-a-coffee7219.logowik.com.webp" height="40" alt="Buy Me a Coffee" />
   </a>
   &nbsp;&nbsp;
   <a href="https://ko-fi.com/H2H01SXZC7">
