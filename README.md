@@ -78,6 +78,7 @@ Each guide explains what the technology does, how I used it in my homelab, and w
 | [Adguard-Home](https://github.com/eddycak37/Adguard-Home) | See how DNS filtering checks a device's website lookups against rules; I first set it up to reduce intrusive ads while reading manhua. |
 | [Tailscale](https://github.com/eddycak37/Tailscale) | Learn how I set up private remote access to reach my homelab away from home, and what I discovered while comparing networking approaches. |
 | [Docker-Media-Server](https://github.com/eddycak37/Docker-Media-Server) | Explore how I organize Docker applications, Compose stacks, storage, and networking for my current media and file services, with maintenance and recovery notes. |
+| [LinkStack](https://docker.tailecf1e4.ts.net/) | Visit my personal link page, hosted as a separate guest in my homelab. |
 | [Nextcloud](https://github.com/eddycak37/Nextcloud) | Read the story of my earlier self-hosted cloud: what I learned about file storage and reliability, and why I later moved file sharing to Copyparty. *(Not a current deployment.)* |
 
 ---
