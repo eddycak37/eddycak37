@@ -1,69 +1,95 @@
-<p align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMmF1MXdrZ2N2cmM5MXNxYWphYzgxeDNha3R5cHRtZGpvdnV1bWRlNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/BGZTfUlsBmgaPLmKiN/giphy.gif"/>
-</p>
-
-<h3 align="center">
-  <a href="www.linkedin.com/in/edward-cake-guindon-59918538b" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/eddycak37/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
-  <a href="https://www.facebook.com/edward.cakeguindon" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="facebook logo"  />
-  </a>
-  <a href="https://www.twitch.tv/yourdaddyapollo" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitch logo"  />
-  </a>
-</h3>
+# Hey there! 👋 I'm Daddy Apollo
 
 <p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=eddycak37.eddycak37&"  />
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMmF1MXdrZ2N2cmM5MXNxYWphYzgxeDNha3R5cHRtZGpvdnV1bWRlNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/BGZTfUlsBmgaPLmKiN/giphy.gif" alt="Animated welcome GIF" />
 </p>
- 
-<h1 align="center">Hey there! 👋</h1>
 
-<h2>👩‍💻  About Me</h2>
+<p align="center">
+  <a href="http://192.168.0.11/">
+    <img src="https://img.shields.io/badge/MY%20LINKS%20%7C%20LINKSTACK-2ea44f?style=for-the-badge" alt="MY LINKS | LINKSTACK" />
+  </a>
+</p>
 
-Male living in Montreal, Canada since July 2025
+<p align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=eddycak37.eddycak37" alt="Profile visitor counter" />
+</p>
 
-- 🔭 I'm currently employed at Cote-des-Neiges Black Community Association as an Administration Coordinator. I have experience in cooking, administration, finance and computers
-- 📚 I'm currently learning to create my own homelab. I've done one in the past with a couple of stuffs on an old computer, but I didn't had all the hardware required to implement what I wanted and it wasn't properly done. Since then, I've changed my mind and I'm planning to create a light self-hosting server using Proxmox VE.
-- ⚡ In my free time I love to read manhuas. I also spend most of my time gaming on PC and console. I love to go to the gym and I'm also trying to learn by myself Muay Thai and Boxing.
-- 👩‍💻 I am currently dealing with some fags taking my identities. They can go in hell and should seek Jesus or God. Tips for them: Wrong way, the road should be straight and cisgendered for god sake
+## 👨‍💻 About Me
 
-Here some files to understand who I AM, what I DID and MY STORY:
-- [Daddy Eddy's story](https://share.vandall.com/file/B3ptK87MsUUs): https://share.vandall.com/file/B3ptK87MsUUs
-- [Daddy Eddy's education and Career](https://share.vandall.com/file/zgef6lH1vGsC): https://share.vandall.com/file/zgef6lH1vGsC
-- [Judicial documents](https://share.vandall.com/file/-jDuQzntydLQ): https://share.vandall.com/file/-jDuQzntydLQ
-- [Memes found by Daddy Eddy](https://share.vandall.com/file/N6XvVu71N6nV): https://share.vandall.com/file/N6XvVu71N6nV
+I'm Daddy Apollo, based in Montréal, Québec, Canada. I have experience in administration, finance, cooking, and computer-related projects. I'm particularly interested in technology, self-hosting, infrastructure, and learning through hands-on projects.
 
--Signed by your cisgender straight homeboy tired of creepers (Minecraft) and identity theft
+## 🖥️ My Homelab Journey
 
-<h2>🛠 Language and tools</h2>
+### First generation — HP ProDesk 600 G3 SFF (historical / retired)
 
-<h1 align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" height="40" alt="debian logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/filezilla/filezilla-plain.svg" height="40" alt="filezilla logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" height="40" alt="ubuntu logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=powershell" height="40" alt="powershell logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/androidstudio/3DDC84" height="40" alt="androidstudio logo"  />
-</h1>
+My first homelab introduced me to virtualization, storage management, networking, and self-hosted applications. Technologies I explored included Proxmox VE, TrueNAS, AdGuard Home, Tailscale, Nginx Proxy Manager, Jellyfin, and media management apps.
 
-<h2>$ If you wish to support me</h2>
+### Second generation — Lenovo ThinkPad T480 (current)
 
-<a href="https://www.buymeacoffee.com/eddycak37" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
+- Intel Core i5-8350U
+- 16 GB DDR4 RAM
+- Intel UHD Graphics 620
+- 2 TB NVMe SSD
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H2H01SXZC7)
+I independently installed and configured Proxmox VE, AdGuard Home, and LinkStack, then expanded the setup with Docker, Docker Compose, media services, remote access, and photo management.
 
-#### Finally, big thank you to [Profile Readme Generator](https://profile-readme-generator.com/) for helping me create this Readme page
+**Current infrastructure**
+
+- **Proxmox VE** — virtualization
+- **AdGuard Home** — DNS filtering
+- **Docker / Docker Compose** — application deployment
+- **Tailscale** — remote access
+- **LinkStack** — personal link management
+
+**Current self-hosted apps:** Jellyfin, Immich, Copyparty, Seerr, Radarr, Sonarr, Lidarr, Bazarr, Prowlarr, qBittorrent, SABnzbd, Navidrome, MusicGrabber, FlareSolverr.
+
+I continuously improve, maintain, troubleshoot, and document my homelab.
+
+## 📂 Featured Projects
+
+| Repository | Description |
+| --- | --- |
+| [Homelab Journey](https://github.com/eddycak37/Homelab-Journey) | My homelab evolution and infrastructure documentation |
+| [Proxmox VE](https://github.com/eddycak37/Proxmox-VE) | Virtualization setup and configuration |
+| [AdGuard Home](https://github.com/eddycak37/Adguard-Home) | DNS filtering and network configuration |
+| [Tailscale](https://github.com/eddycak37/Tailscale) | Remote access and connectivity |
+| [Nextcloud](https://github.com/eddycak37/Nextcloud) | Historical self-hosted cloud installation |
+
+Some repositories document historical installations and configurations rather than current deployments.
+
+## 🛠️ Technologies & Tools
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="48" height="48" alt="Linux" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" width="48" height="48" alt="Windows" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="48" height="48" alt="Android" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apple/apple-original.svg" width="48" height="48" alt="Apple" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/filezilla/BF0000" width="48" height="48" alt="FileZilla" />
+</p>
+
+## 🎮 Beyond Technology
+
+- PC and console gaming
+- Reading manhua
+- Going to the gym
+- Learning about boxing and Muay Thai
+- Exploring new technologies and projects
+
+## ☕ Support My Work
+
+If you enjoy my projects or find my documentation useful, you can support me here:
+
+<p>
+  <a href="https://www.buymeacoffee.com/eddycak37">
+    <img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me a Coffee" />
+  </a>
+  <a href="https://ko-fi.com/H2H01SXZC7">
+    <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Ko-fi" />
+  </a>
+</p>
+
+<p align="center"><em>Building, breaking, learning, and improving — one project at a time.</em></p>
