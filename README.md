@@ -69,16 +69,16 @@ Docker runs inside a **Debian 13 Proxmox LXC**. Docker containers run within tha
 
 ## 📂 Featured projects
 
-Explore my repositories for the details, configuration notes, and lessons behind each project.
+Each guide explains what the technology does, how I used it in my homelab, and what I learned along the way. Start with the topic that interests you, then use the linked documentation to follow the details at your own pace.
 
 | Repository | Description |
 | --- | --- |
-| [Homelab-Journey](https://github.com/eddycak37/Homelab-Journey) | My homelab evolution, lessons learned, and infrastructure overview |
-| [Proxmox-VE](https://github.com/eddycak37/Proxmox-VE) | Proxmox installation and virtualization documentation |
-| [Adguard-Home](https://github.com/eddycak37/Adguard-Home) | DNS filtering and network configuration |
-| [Tailscale](https://github.com/eddycak37/Tailscale) | Remote access, mesh VPN, and exit-node configuration |
-| [Docker-Media-Server](https://github.com/eddycak37/Docker-Media-Server) | Docker media stack, applications, integrations, and maintenance |
-| [Nextcloud](https://github.com/eddycak37/Nextcloud) | Historical self-hosted cloud installation *(not a current deployment)* |
+| [Homelab-Journey](https://github.com/eddycak37/Homelab-Journey) | Follow how I built and reshaped a home server, what a homelab can help you learn, and why I moved from an HP desktop to a ThinkPad. |
+| [Proxmox-VE](https://github.com/eddycak37/Proxmox-VE) | Learn how I installed Proxmox VE on my ThinkPad and how a hypervisor lets one computer run separate virtual machines and Linux containers. |
+| [Adguard-Home](https://github.com/eddycak37/Adguard-Home) | See how DNS filtering checks a device's website lookups against rules; I first set it up to reduce intrusive ads while reading manhua. |
+| [Tailscale](https://github.com/eddycak37/Tailscale) | Learn how I set up private remote access to reach my homelab away from home, and what I discovered while comparing networking approaches. |
+| [Docker-Media-Server](https://github.com/eddycak37/Docker-Media-Server) | Explore how I organize Docker applications, Compose stacks, storage, and networking for my current media and file services, with maintenance and recovery notes. |
+| [Nextcloud](https://github.com/eddycak37/Nextcloud) | Read the story of my earlier self-hosted cloud: what I learned about file storage and reliability, and why I later moved file sharing to Copyparty. *(Not a current deployment.)* |
 
 ---
 
