@@ -66,7 +66,7 @@ Docker runs inside a **Debian 13 Proxmox LXC**. Docker containers run within tha
 | MusicGrabber | Music playlist and acquisition workflow |
 | FlareSolverr | Browser challenge assistance for compatible indexer requests |
 
-I installed Jellyfin on my Samsung Smart TV using Developer Mode and Apps2Samsung. On my iPad, I currently use the official Jellyfin app; I plan to switch to Moonfin. I'm also adding Moonbase, though its role in my setup is not documented yet.
+I installed Jellyfin on my Samsung Smart TV using Developer Mode and Apps2Samsung. Moonfin and Moonbase are present in my Jellyfin/Seerr environment. My iPad currently uses the official Jellyfin app; switching it to Moonfin is planned, not complete.
 
 ---
 
