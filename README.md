@@ -51,7 +51,9 @@ Docker runs inside a **Debian 13 Proxmox LXC**. Docker containers run within tha
 | Application | Purpose |
 | --- | --- |
 | Jellyfin | My self-hosted media server |
-| Finamp | Music playback from Jellyfin on my iPhone 15 Pro |
+| Streamyfin | Jellyfin app on my iPad Air (5th generation) and iPhone |
+| Finamp | Navidrome music app on my iPhone |
+| Mealie | Recipe management |
 | Immich | Photo and video management |
 | Copyparty | File sharing and access |
 | Seerr | Media request management |
@@ -66,7 +68,7 @@ Docker runs inside a **Debian 13 Proxmox LXC**. Docker containers run within tha
 | MusicGrabber | Music playlist and acquisition workflow |
 | FlareSolverr | Browser challenge assistance for compatible indexer requests |
 
-I installed Jellyfin on my Samsung Smart TV using Developer Mode and Apps2Samsung. Moonfin and Moonbase are present in my Jellyfin/Seerr environment. My iPad currently uses the official Jellyfin app; switching it to Moonfin is planned, not complete.
+Both Streamyfin clients use the same Jellyfin instance and libraries. On my iPad Air, I also use Mealie Recipes by Michael Haiszan. I installed Jellyfin on my Samsung Smart TV using Developer Mode and Apps2Samsung. Moonfin and Moonbase are present in my Jellyfin/Seerr environment; switching the iPad from Streamyfin to Moonfin is planned, not complete. For more, see [Homelab-Journey](https://github.com/eddycak37/Homelab-Journey), [Docker-Media-Server](https://github.com/eddycak37/Docker-Media-Server), and [Mealie](https://github.com/eddycak37/Mealie).
 
 ---
 
