@@ -7,7 +7,7 @@
 I'm based in **Montréal, Québec, Canada**, with a background in administration, finance, cooking, and computer-related projects. I enjoy technology, self-hosting, homelab infrastructure, virtualization, networking, and Linux—and learning by building, troubleshooting, and improving real systems.
 
 <p align="center">
-  <a href="<http://192.168.0.11/>">
+  <a href="<http://192.168.0.11>">
     <img src="https://img.shields.io/badge/LinkStack-My%20links-5577aa?style=for-the-badge" alt="Visit my LinkStack page" />
   </a>
 </p>
