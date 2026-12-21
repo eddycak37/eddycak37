@@ -51,8 +51,8 @@ Docker runs inside a **Debian 13 Proxmox LXC**. Docker containers run within tha
 | Application | Purpose |
 | --- | --- |
 | Jellyfin | My self-hosted media server |
-| Streamyfin | Jellyfin app on my iPad Air (5th generation) and iPhone |
-| Finamp | Navidrome music app on my iPhone |
+| Streamyfin | Jellyfin app on my iPad Air (5th generation) and iPhone 15 Pro |
+| Finamp | Navidrome music app on my iPhone 15 Pro |
 | Mealie | Recipe management |
 | Immich | Photo and video management |
 | Copyparty | File sharing and access |
